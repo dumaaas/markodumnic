@@ -76,6 +76,7 @@ export const work: Project[] = [
     description: 'The first ELD product in the family: hours of service logs, fleet tracking and integrations for US carriers.',
     stack: ['React', 'JavaScript'],
     demo: 'https://prologs.us',
+    image: '/projects/prologs.webp',
   },
   {
     name: 'Dobrodošli',
