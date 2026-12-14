@@ -50,10 +50,10 @@ export const jobs: Job[] = [
       'Telekom.me: regular frontend work on the website, landing pages and MoEngage integration',
       'Locate London: frontend for the Navigator and ChatBot, embeddable across multiple websites',
       'Balkan Transfer: airport transfer search and booking across 100+ cities',
-      'Baba Ganuš: food ordering mobile app for a restaurant in Podgorica',
+      'Baba Ganuš: food ordering mobile app in React Native for a restaurant in Podgorica',
       'City Curator admin dashboard and a full-stack online library for ICT Cortex',
     ],
-    stack: ['Vue', 'Nuxt', 'React', 'Next.js', 'Laravel', 'SCSS', 'Tailwind'],
+    stack: ['Vue', 'Nuxt', 'React', 'React Native', 'Next.js', 'Laravel', 'SCSS', 'Tailwind'],
   },
 ]
 

@@ -154,7 +154,7 @@ export const work: Project[] = [
     role: 'Mobile app',
     year: '2021 — 2024',
     description: 'Food ordering mobile app for a restaurant in Podgorica.',
-    stack: ['Mobile app', 'Android'],
+    stack: ['React Native', 'Mobile app'],
     demo: 'https://play.google.com/store/apps/details?id=com.bildstudio.babaganus',
   },
 ]
