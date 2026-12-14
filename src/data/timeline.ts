@@ -26,7 +26,6 @@ export const timeline: Year[] = [
     changes: [
       { type: 'added', text: 'Beach club system goes live: sunbed rental, digital menu, live orders to bar and kitchen' },
       { type: 'added', text: 'Fleet dashboards, driver safety and ELD products growing at Andrex Code' },
-      { type: 'added', text: 'Blender + Three.js scenes in the browser' },
     ],
   },
   {
